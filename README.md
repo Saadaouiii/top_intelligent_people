@@ -1,0 +1,3 @@
+This model can help us get more information about the intelligent people in the world of all time (gender,region,...).
+And also by this model we can compare these individuals by their IQ , achievement, notable works ...
+So by this model we can win a lot of time to gain a lot of information aobut the world's intelligent people
